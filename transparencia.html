@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparencia - Partidas Felices</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html">🐾 Partidas Felices</a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="animales.html">Animales</a></li>
+                    <li><a href="transparencia.html" class="active">Transparencia</a></li>
+                    <li><a href="seguimiento.html">Seguimiento</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <section class="transparency">
+        <div class="container">
+            <h2 class="section-title">Transparencia en Donaciones</h2>
+            <div class="transparency-content">
+                <div class="transparency-text">
+                    <p>En Partidas Felices valoramos la confianza de nuestros donantes. Por eso, mostramos de forma clara y transparente cómo utilizamos cada aportación para el bienestar de nuestros animales rescatados.</p>
+                    <p>Tu apoyo nos permite continuar con nuestra labor de rescate, atención veterinaria, alimentación y cuidado de los animales hasta que encuentran un hogar permanente.</p>
+                    <p class="highlight-text"><strong>¡Gracias por confiar en nosotros y ser parte de esta causa!</strong></p>
+                    
+                    <div class="impact-stats">
+                        <div class="impact-stat">
+                            <span class="impact-number">500+</span>
+                            <span class="impact-label">Animales rescatados</span>
+                        </div>
+                        <div class="impact-stat">
+                            <span class="impact-number">300+</span>
+                            <span class="impact-label">Familias felices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="transparency-chart">
+                    <h3>Distribución de Donaciones 2023</h3>
+                    <div class="chart-item">
+                        <div class="chart-label">
+                            <span>Alimentación</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="chart-bar">
+                            <div class="chart-fill" style="width: 40%; background-color: #4CAF50;"></div>
+                        </div>
+                    </div>
+                    <div class="chart-item">
+                        <div class="chart-label">
+                            <span>Atención Veterinaria</span>
+                            <span>35%</span>
+                        </div>
+                        <div class="chart-bar">
+                            <div class="chart-fill" style="width: 35%; background-color: #2196F3;"></div>
+                        </div>
+                    </div>
+                    <div class="chart-item">
+                        <div class="chart-label">
+                            <span>Mantenimiento</span>
+                            <span>15%</span>
+                        </div>
+                        <div class="chart-bar">
+                            <div class="chart-fill" style="width: 15%; background-color: #FF9800;"></div>
+                        </div>
+                    </div>
+                    <div class="chart-item">
+                        <div class="chart-label">
+                            <span>Gastos Administrativos</span>
+                            <span>10%</span>
+                        </div>
+                        <div class="chart-bar">
+                            <div class="chart-fill" style="width: 10%; background-color: #9C27B0;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="donation-options">
+                <h3>¿Cómo puedes ayudar?</h3>
+                <div class="options-grid">
+                    <div class="option-card">
+                        <div class="option-icon">💰</div>
+                        <h4>Donación Monetaria</h4>
+                        <p>Ayuda con los gastos de alimentación y veterinaria</p>
+                        <button class="btn btn-primary" onclick="showDonationModal()">Donar Ahora</button>
+                    </div>
+                    <div class="option-card">
+                        <div class="option-icon">🛒</div>
+                        <h4>Donación en Especie</h4>
+                        <p>Alimento, medicamentos o materiales de cuidado</p>
+                        <a href="contacto.html" class="btn btn-outline">Coordinar Entrega</a>
+                    </div>
+                    <div class="option-card">
+                        <div class="option-icon">👥</div>
+                        <h4>Voluntariado</h4>
+                        <p>Dona tu tiempo y ayuda directamente</p>
+                        <a href="contacto.html" class="btn btn-outline">Ser Voluntario</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Donación -->
+    <div class="modal-overlay" id="donation-modal" style="display: none;">
+        <div class="modal">
+            <h3>Realizar Donación</h3>
+            <p>Selecciona el monto que deseas donar:</p>
+            <div class="donation-amounts">
+                <button class="amount-btn" data-amount="100">$100</button>
+                <button class="amount-btn" data-amount="250">$250</button>
+                <button class="amount-btn" data-amount="500">$500</button>
+                <button class="amount-btn" data-amount="1000">$1,000</button>
+            </div>
+            <div class="custom-amount">
+                <input type="number" placeholder="Otro monto" id="custom-amount">
+                <span>MXN</span>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" onclick="processDonation()">Continuar</button>
+                <button class="btn btn-secondary" onclick="closeDonationModal()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Partidas Felices</h3>
+                    <p>Centro de Adopción dedicado a rescatar, atender y dar en adopción perritos y gatitos en situación de abandono.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📍 Dirección: Calle Animales Felices 123</p>
+                    <p>📞 Teléfono: (123) 456-7890</p>
+                    <p>✉️ Email: info@partidasfelices.org</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Partidas Felices - Centro de Adopción. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

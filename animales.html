@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animales - Partidas Felices</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html">🐾 Partidas Felices</a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="animales.html" class="active">Animales</a></li>
+                    <li><a href="transparencia.html">Transparencia</a></li>
+                    <li><a href="seguimiento.html">Seguimiento</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <section class="animals-page">
+        <div class="container">
+            <h1 class="section-title">Nuestros Animales en Busca de Hogar</h1>
+            <p class="page-description">Todos nuestros animales están vacunados, desparasitados y esterilizados antes de la adopción.</p>
+            
+            <!-- Filtros -->
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="species-filter">Especie:</label>
+                    <select id="species-filter">
+                        <option value="all">Todos</option>
+                        <option value="perro">Perros</option>
+                        <option value="gato">Gatos</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="status-filter">Estado:</label>
+                    <select id="status-filter">
+                        <option value="all">Todos</option>
+                        <option value="available">Disponibles</option>
+                        <option value="adopted">Adoptados</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="age-filter">Edad:</label>
+                    <select id="age-filter">
+                        <option value="all">Todas</option>
+                        <option value="young">Cachorro (0-2 años)</option>
+                        <option value="adult">Adulto (3-7 años)</option>
+                        <option value="senior">Senior (8+ años)</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-secondary" onclick="clearFilters()">Limpiar Filtros</button>
+            </div>
+
+            <!-- Contador de resultados -->
+            <div class="results-count">
+                <span id="results-count">0</span> animal(es) encontrado(s)
+            </div>
+
+            <!-- Grid de animales -->
+            <div class="animals-grid" id="animals-grid">
+                <!-- Los animales se cargan dinámicamente -->
+            </div>
+
+            <!-- Sin resultados -->
+            <div class="no-results" id="no-results" style="display: none;">
+                <p>No se encontraron animales con los filtros seleccionados.</p>
+                <button class="btn" onclick="clearFilters()">Mostrar todos los animales</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Partidas Felices</h3>
+                    <p>Centro de Adopción dedicado a rescatar, atender y dar en adopción perritos y gatitos en situación de abandono.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📍 Dirección: Calle Animales Felices 123</p>
+                    <p>📞 Teléfono: (123) 456-7890</p>
+                    <p>✉️ Email: info@partidasfelices.org</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Partidas Felices - Centro de Adopción. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

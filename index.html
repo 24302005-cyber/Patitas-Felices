@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partidas Felices - Centro de Adopción</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="index.html">🐾 Partidas Felices</a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="animales.html">Animales</a></li>
+                    <li><a href="transparencia.html">Transparencia</a></li>
+                    <li><a href="seguimiento.html">Seguimiento</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero">
+        <div class="container">
+            <h1>Encuentra a tu compañero perfecto</h1>
+            <p>En Partidas Felices rescatamos, cuidamos y damos en adopción perritos y gatitos en situación de abandono. Ayúdanos a darles un hogar lleno de amor.</p>
+            <div class="hero-buttons">
+                <a href="animales.html" class="btn btn-primary">Ver animales disponibles</a>
+                <a href="transparencia.html" class="btn btn-secondary">Cómo ayudar</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animales Destacados -->
+    <section class="featured-animals">
+        <div class="container">
+            <h2 class="section-title">Animales Destacados</h2>
+            <div class="animals-grid" id="featured-animals">
+                <!-- Los animales se cargan dinámicamente con JavaScript -->
+            </div>
+            
+            <div class="view-all-container">
+                <a href="animales.html" class="btn btn-outline" id="view-all-btn">
+                    Ver todos los animales (<span id="available-count">0</span> disponibles)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="stat-number" id="adopted-count">0</span>
+                    <span class="stat-label">Animales Adoptados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" id="available-count-stats">0</span>
+                    <span class="stat-label">Buscando Hogar</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Comprometidos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Partidas Felices</h3>
+                    <p>Centro de Adopción dedicado a rescatar, atender y dar en adopción perritos y gatitos en situación de abandono.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p>📍 Dirección: Calle Animales Felices 123</p>
+                    <p>📞 Teléfono: (123) 456-7890</p>
+                    <p>✉️ Email: info@partidasfelices.org</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Horario</h3>
+                    <p>Lunes a Viernes: 9:00 - 18:00</p>
+                    <p>Sábados: 10:00 - 16:00</p>
+                    <p>Domingos: Cerrado</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Partidas Felices - Centro de Adopción. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+   <!-- Modal de Adopción -->
+<div class="modal-overlay" id="adoption-modal" style="display: none;">
+    <div class="modal">
+        <h3 id="modal-title">Solicitar Adopción</h3>
+        <div class="modal-content">
+            <p id="modal-description">Completa el formulario para solicitar la adopción.</p>
+            <!-- El formulario se creará dinámicamente aquí -->
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
